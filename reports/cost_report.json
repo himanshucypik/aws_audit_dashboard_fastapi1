@@ -1,0 +1,9 @@
+{
+  "profile": "default",
+  "region": "us-east-1",
+  "timestamp": "2025-07-25T11:08:57.716463",
+  "summary": {
+    "service": "AmazonEC2",
+    "cost": 15.5
+  }
+}
